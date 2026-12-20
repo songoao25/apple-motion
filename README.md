@@ -1,6 +1,12 @@
 # apple-motion
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/apple-motion)](https://github.com/songoao25/apple-motion/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/apple-motion)](https://github.com/songoao25/apple-motion/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/apple-motion)](https://github.com/songoao25/apple-motion/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/apple-motion)](https://github.com/songoao25/apple-motion/issues)
+
+**English** | [简体中文](README.zh-CN.md)
 
 Apple's motion system, ported 1:1 — as a reusable open-source library.
 
