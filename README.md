@@ -1,5 +1,7 @@
 # apple-motion
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Apple's motion system, ported 1:1 — as a reusable open-source library.
 
 This is **not** a design system and **not** a UI kit. It is a single thing: **Apple's animation system** (iOS 27 / macOS 27), systematised into one shared token file plus ready-to-use code for every platform, so that a web page, an Android app, a Windows app, a Flutter app and a React Native app can all move the same way an iPhone does.
@@ -60,5 +62,7 @@ Apple has never published its motion system as one document. The numbers here co
 A few values in the community are widely cited but **were not found in any Apple document**. They are marked `unverified` in `tokens/motion.json` and in the docs — most notably the community "AppleSheet" curve `cubic-bezier(0.32, 0.72, 0, 1)` and the WinUI `Period ≡ response` mapping. Do not treat them as Apple-published values.
 
 ## License
+
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
 MIT. See [LICENSE](LICENSE).
