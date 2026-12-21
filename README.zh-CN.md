@@ -14,4 +14,4 @@
 
 ## 许可证
 
-MITNC-1.0（MIT + No Claude）。见 [LICENSE](LICENSE)。
+本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
