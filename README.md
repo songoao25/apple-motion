@@ -69,6 +69,4 @@ A few values in the community are widely cited but **were not found in any Apple
 
 ## License
 
-This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
-
-MIT. See [LICENSE](LICENSE).
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
