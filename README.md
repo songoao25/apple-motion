@@ -67,6 +67,18 @@ Apple has never published its motion system as one document. The numbers here co
 
 A few values in the community are widely cited but **were not found in any Apple document**. They are marked `unverified` in `tokens/motion.json` and in the docs — most notably the community "AppleSheet" curve `cubic-bezier(0.32, 0.72, 0, 1)` and the WinUI `Period ≡ response` mapping. Do not treat them as Apple-published values.
 
+## Community contributions
+
+<!-- COMMUNITY-CREDITS:START -->
+
+Thank you to everyone who has helped through code, reports, testing, ideas and thoughtful questions. Useful work can be recognized even when the original PR was not merged; these are not Git commit-author statistics.
+
+No external contribution credits have been verified for this record yet. Useful issues and pull requests are welcome.
+
+[Contribution records & evidence](CONTRIBUTORS.md) · [Contributing guide](CONTRIBUTING.md)
+
+<!-- COMMUNITY-CREDITS:END -->
+
 ## License
 
 Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
